@@ -1,0 +1,72 @@
+body{margin:0;
+    font-family:Arial;
+    background:#08111f;
+    color:#fff}
+header{display:flex;
+    justify-content:space-between;
+    padding:20px;
+    background:#0d1b2a}
+nav a{color:#a10e50;
+    margin:10px;
+    text-decoration:none}
+.hero{text-align:center;
+    padding:60px 20px}
+button{padding:15px 30px;
+    background:#e63946;
+    color:#fff;
+    border:none;border-radius:10px;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    padding:20px}
+.card{background:#16263d;
+    padding:20px;
+    border-radius:12px;
+    text-align:center}
+.features,footer{text-align:center;padding:30px}
+/* Make the card the relative anchor point */
+.card {
+  position: relative; 
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+/* Hover effect to show interactivity */
+.card:hover {
+  background: #1d314e;
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+/* Stretch the link to cover the entire container */
+.card-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; /* Hides the text link while keeping the clickable area */
+  z-index: 1;
+}
+
+/* Optional spacing fix for emojis */
+.card-icon {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+/* Strip bullets and layout list horizontally */
+.features ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Style each individual feature badge */
+.features li {
+  background: #16263d;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #e63946;
+  font-size: 0.9rem;
+}
